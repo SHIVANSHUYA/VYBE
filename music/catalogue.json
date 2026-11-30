@@ -1,0 +1,58 @@
+{
+  "songs": [
+    {
+      "id": "mockingbird",
+      "title": "Mockingbird",
+      "artist": "Eminem",
+      "album": "The Eminem Show",
+      "genre": "Eminem",
+      "file": "music/Mockingbird.mp3",
+      "artwork": "music/img/Mockingbird.jpg"
+    },
+    {
+      "id": "without_me",
+      "title": "Without Me",
+      "artist": "Eminem",
+      "album": "The Eminem Show",
+      "genre": "Eminem",
+      "file": "music/Without_Me.mp3",
+      "artwork": "music/img/Without_Me.jpg"
+    },
+    {
+      "id": "stan",
+      "title": "Stan",
+      "artist": "Eminem",
+      "album": "The Marshall Mathers LP",
+      "genre": "Eminem",
+      "file": "https://s3.ustatik.com/audio.com.audio/transcoding/98/71/1860146950257198-1860146950334560-1860146967911601.mp3?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=F0E8U41NBMMW3Y027UTJ%2F20261106%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261106T130622Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=fd41b2d104df641951b5b4d454ba6cf60a608017e04eb08610eb81fd808e8171",
+      "artwork": "https://a10.gaanacdn.com/gn_img/albums/ZaP37RKDy7/P37l7qyRWD/size_m.jpg"
+    },
+    {
+      "id": "lose_yourself",
+      "title": "Lose Yourself",
+      "artist": "Eminem",
+      "album": "8 Mile",
+      "genre": "Eminem",
+      "file": "https://s3.ustatik.com/audio.com.audio/transcoding/23/45/1869797897154523-1869797897270197-1869797906126238.mp3?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=F0E8U41NBMMW3Y027UTJ%2F20261107%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261107T171537Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=19768dfe078e7879588569d630fef1459c1e5894faf73fe99b3114ed4583cf4e1",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273ed1490bec97b20e519d083ac"
+    },
+    {
+      "id": "the_real_slim_shady",
+      "title": "The Real Slim Shady",
+      "artist": "Eminem",
+      "album": "The Marshall Mathers LP",
+      "genre": "Eminem",
+      "file": "https://s3.ustatik.com/audio.com.audio/transcoding/48/21/1832351568402148-1832351568454084-1832351589444501.mp3?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=F0E8U41NBMMW3Y027UTJ%2F20261107%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261107T233531Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=2966b4a5cccd2f73e3b2315e2bb4ac969a4288c2b297e955b4659e2dfd4d98bc",
+      "artwork": "https://images.genius.com/8f4b55841334eb46fe1b93515abc64db.1000x1000x1.png"
+    },
+    {
+      "id": "cleanin_out_my_closet",
+      "title": "Cleanin' Out My Closet",
+      "artist": "Eminem",
+      "album": "The Eminem Show",
+      "genre": "Eminem",
+      "file": "https://s3.ustatik.com/audio.com.audio/transcoding/94/67/1869538132766794-1869538132846525-1869538135351382.mp3?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=F0E8U41NBMMW3Y027UTJ%2F20261105%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261105T071936Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=3c65973071039567be36dcb6e39e3e1e4140df9ab6ad9df7716ddd39bb966045",
+      "artwork": "https://uk.rarevinyl.com/cdn/shop/products/eminem-cleanin-out-my-closet-japanese-promo-cd-single-cd5-uics-5021-227365_grande.jpg?v=1706057654"
+    }
+  ]
+}
